@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.1.6",
+			"title": "Versão 2.1.6",
+			"date": "2026-12-01",
+			"at": "2026-12-01T18:24:17-03:00",
+			"text": "Login mais rápido: menos consultas ao banco na entrada, personagem carregado de uma vez e o jogo espera mais antes de desistir ('Conectando ao servidor...'). Se a lista de personagens não carregar, o jogo avisa e tenta de novo, sem criar personagem sozinho. Monstros não cortam mais a animação de ataque quando levam golpe.",
+			"image": "novidade_2_1_6.jpg"
+		},
+		{
 			"id": "2.1.5",
 			"title": "Versão 2.1.5",
 			"date": "2026-12-01",
