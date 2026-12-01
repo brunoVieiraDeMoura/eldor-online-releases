@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.1.4",
+			"title": "Versão 2.1.4: Correções",
+			"date": "2026-11-30",
+			"at": "2026-11-30T21:19:49-03:00",
+			"text": "Correções: Expulsar Mortos-vivos voltou a ter chance (até 70%) e todos os mortos-vivos atacam; o guia da missão \"O Objeto que Não Era Pedra\" leva à porta da estalagem; com o PvP desligado você continua montado ao passar por portais; buffs instantâneos do Druida funcionam na forma animal (volta à forma humana); depois de uma habilidade corpo a corpo, o auto ataque liga sozinho.",
+			"image": "novidade_2_1_4.jpg"
+		},
+		{
 			"id": "2.1.3",
 			"title": "Versão 2.1.3: Correções e Pedra do rastro",
 			"date": "2026-11-30",
