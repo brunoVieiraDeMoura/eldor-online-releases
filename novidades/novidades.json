@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.1",
+			"title": "Versão 2.2.1",
+			"date": "2026-12-02",
+			"at": "2026-12-02T16:41:06-03:00",
+			"text": "Músicas novas em Kaishan, Valthera e Nayrath (com ambiente de deserto, gelo e lava), grilos à noite em Eryndor e Kaishan; cascos do cavalo batendo no ritmo da passada em cada piso; buffs de velocidade não aceleram mais o cavalo; D3 agora se chama Duas Pontes; Esc solta o jogador selecionado; correções no nome do mapa sob o minimapa e na dica dos buffs.",
+			"image": "novidade_2_2_1.jpg"
+		},
+		{
 			"id": "2.2.0",
 			"title": "Versão 2.2.0",
 			"date": "2026-12-02",
