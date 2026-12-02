@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.0",
+			"title": "Versão 2.2.0",
+			"date": "2026-12-02",
+			"at": "2026-12-02T08:02:42-03:00",
+			"text": "Painel da equipe: GMs e administradores ganham ferramentas dentro do jogo (F9) para atender e moderar mais rápido. Também: correções de mapas (portas viradas para a câmera em vários vilarejos, entrada das Cavernas Azuis de volta), descrições que faltavam no registro da Guilda e ajustes no Portal do Acólito.",
+			"image": "novidade_2_2_0.jpg"
+		},
+		{
 			"id": "2.1.9",
 			"title": "Versão 2.1.9",
 			"date": "2026-12-02",
