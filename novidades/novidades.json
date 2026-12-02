@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.2",
+			"title": "Versão 2.2.2",
+			"date": "2026-12-02",
+			"at": "2026-12-02T19:53:31-03:00",
+			"text": "Cascos do cavalo agora soam de verdade (o seu em volume cheio, o dos outros cai com a distância); nome comprido do mapa sob o minimapa quebra em duas linhas; painel de GM: Remover chapéus e Peso sem limite.",
+			"image": "novidade_2_2_2.jpg"
+		},
+		{
 			"id": "2.2.1",
 			"title": "Versão 2.2.1",
 			"date": "2026-12-02",
