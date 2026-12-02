@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.1.8",
+			"title": "Versão 2.1.8",
+			"date": "2026-12-01",
+			"at": "2026-12-01T23:43:41-03:00",
+			"text": "Novo armeiro no subsolo do esconderijo dos gatunos (nas 4 cidades): adagas da loja de couro e katars (Jur, Katar, Jamadhar) para Assassinos.",
+			"image": "novidade_2_1_8.jpg"
+		},
+		{
 			"id": "2.1.7",
 			"title": "Versão 2.1.7",
 			"date": "2026-12-01",
