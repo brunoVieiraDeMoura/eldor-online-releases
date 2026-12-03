@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.3",
+			"title": "Versão 2.2.3: Grande ajuste de equilíbrio",
+			"date": "2026-12-03",
+			"at": "2026-12-03T17:38:24-03:00",
+			"text": "Monstros não dão mais ouro: venda ao mercador o que eles deixam, com preços revistos, e há novas frutas e geleias para recuperar vida e SP. O refino mudou: os primeiros níveis nunca falham, as taxas caíram e agora dá para juntar fragmentos (5 viram 1 minério no ferreiro). Chegou a Stamina: ligada, dá +50% de experiência e de chance de drop, e o teleporte entre cidades passa a usá-la. Quem ficou fora do jogo volta com uma barra de descanso que dá +50% de experiência. A Guilda dos Aventureiros paga mais emblemas e abriu a loja de equipamentos em três degraus, com bônus até o nível 65. E fique de olho nos monstros raros: um aviso aparece quando um nasce no seu mapa, e cada tipo guarda uma recompensa especial.\r\n\r\nPara o Mercador: nova habilidade Corte Duplo, dois cortes de machado que varrem à frente; Brado de Força agora dá +5 de FOR e +15 de ATK; o Martelo de Thor passa a se chamar Tormenta; e as maestrias de machado já podem ser aprendidas desde o Mercador. O Machado Duplo do Magnata foi removido e os pontos dele voltam para você. Correções: fim da queda de conexão em passos de missão com diálogos longos; o Mapa Atual volta a listar os monstros e corta nomes longos de mapa; as asas do Angelical acompanham o corpo ao sentar ou montar; e a luz das 6h e das 18h agora muda suavemente.",
+			"image": "novidade_2_2_3.jpg"
+		},
+		{
 			"id": "2.2.2",
 			"title": "Versão 2.2.2",
 			"date": "2026-12-02",
