@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.5",
+			"title": "Versão 2.2.5: Armas, monstros raros e launcher",
+			"date": "2026-12-03",
+			"at": "2026-12-03T18:45:19-03:00",
+			"text": "Preços das armas revistos: armas de mesma força custam o mesmo, nenhuma abaixo de 1.000, e o mercador paga metade. O monstro raro de cada mapa já vem ativo quando o mapa sobe; depois de derrotado, volta em 15 minutos. Cores novas: aura vermelha dá experiência de base e aura verde dá o bônus de atributos por 15 minutos. Itens dos primeiros níveis vendem como no ajuste anterior. O jogo passa a abrir somente pelo Eldor Launcher e, quando o servidor for reiniciado, fecha com um aviso para você atualizar. Novo ícone em Trocar fragmentos no ferreiro.",
+			"image": "novidade_2_2_5.jpg"
+		},
+		{
 			"id": "2.2.4",
 			"title": "Versão 2.2.4: Ajuste de ouro no começo",
 			"date": "2026-12-03",
