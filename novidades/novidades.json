@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.4",
+			"title": "Versão 2.2.4: Ajuste de ouro no começo",
+			"date": "2026-12-03",
+			"at": "2026-12-03T17:57:24-03:00",
+			"text": "Os itens que os monstros dos primeiros níveis (até o 20) deixam passam a valer um pouco menos na venda ao mercador, cerca de 40% a menos, para o começo do jogo ficar mais equilibrado. Itens raros, minérios e fragmentos não mudaram. O jogo está em alpha: achou algo estranho, mande um ticket.",
+			"image": "novidade_2_2_4.jpg"
+		},
+		{
 			"id": "2.2.3",
 			"title": "Versão 2.2.3: Grande ajuste de equilíbrio",
 			"date": "2026-12-03",
