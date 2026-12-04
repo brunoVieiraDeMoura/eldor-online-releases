@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.7",
+			"title": "Versão 2.2.7: Loja da Guilda renovada",
+			"date": "2026-12-04",
+			"at": "2026-12-04T11:42:15-03:00",
+			"text": "A loja de equipamentos da Guilda ganhou categorias e uma visualização dos degraus de evolução. As peças que você já possui aparecem como Adquirido.",
+			"image": "novidade_2_2_7.jpg"
+		},
+		{
 			"id": "2.2.6",
 			"title": "Versão 2.2.6: Fragmentos de refino e Monstros Raros",
 			"date": "2026-12-03",
