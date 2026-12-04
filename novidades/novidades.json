@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.2.8",
+			"title": "Versão 2.2.8",
+			"date": "2026-12-04",
+			"at": "2026-12-04T12:19:50-03:00",
+			"text": "Quadro de caçadas da Guilda renovado: o quadro e os balcões mostram as caçadas do seu ranking e dos anteriores, com filtros e ordenação. Missões e caçadas agora rendem experiência, itens e Emblemas, sem ouro. Dentro de lojas, casas e estalagens o som ambiente do mapa para e só a música continua. Os Fragmentos de Lunita e Oricálcio caem com metade da chance.",
+			"image": "novidade_2_2_8.jpg"
+		},
+		{
 			"id": "2.2.7",
 			"title": "Versão 2.2.7: Loja da Guilda renovada",
 			"date": "2026-12-04",
