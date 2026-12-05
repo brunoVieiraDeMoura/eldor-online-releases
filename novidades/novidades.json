@@ -2,6 +2,14 @@
 	"_nota": "Novidades do Eldor Online (launcher: as 8 primeiras; site eldoronline.com.br/novidades: todas). O mais novo primeiro. id = versao, at = hora da publicacao. image = arquivo nesta pasta (1344 x 800, JPG; launcher/imagem_novidade.py gera uma por versao) ou endereco https.",
 	"items": [
 		{
+			"id": "2.3.1",
+			"title": "Versão 2.3.1: Quedas e correções",
+			"date": "2026-12-05",
+			"at": "2026-12-05T16:00:54-03:00",
+			"text": "Corrigido o travamento do servidor no Golpe pelas Costas em jogador. Monstros não ficam parados apanhando. Habilidades nunca batem menos que o ataque básico; carrinho do Mercador visível. Obrigado, BuzzLightyear!",
+			"image": "novidade_2_3_1.jpg"
+		},
+		{
 			"id": "2.3.0",
 			"title": "Versão 2.3.0: Guilda e correções",
 			"date": "2026-12-04",
